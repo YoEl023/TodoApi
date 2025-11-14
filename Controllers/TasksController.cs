@@ -172,6 +172,7 @@ public class TasksController : ControllerBase
     public async Task<ActionResult<IEnumerable<TodoTask>>> GetDeletedTasks()
     {
             var deletedTasks = await _context.Tasks
+            .Include(t => t.User)
             .Where(t => t.IsDeleted == true)
             .ToListAsync();
 
@@ -206,7 +207,7 @@ public class TasksController : ControllerBase
     [HttpGet]
     public async Task<ActionResult<IEnumerable<TodoTask>>> GetTasks([FromQuery] string? search = null)
     {
-        var query = _context.Tasks.Where(t => t.IsDeleted == false);
+        var query = _context.Tasks.Include(t => t.User).Where(t => t.IsDeleted == false);
 
         if (!User.IsInRole("Admin"))
         {

@@ -140,3 +140,4 @@ C:\Users\joel.premkumar\source\repos\TodoApi\obj\Debug\net8.0\TodoApi.genruntime
 C:\Users\joel.premkumar\source\repos\TodoApi\obj\Debug\net8.0\ref\TodoApi.dll
 C:\Users\joel.premkumar\source\repos\TodoApi\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Users\joel.premkumar\source\repos\TodoApi\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\joel.premkumar\source\repos\TodoApi\obj\Debug\net8.0\TodoApi.sourcelink.json
